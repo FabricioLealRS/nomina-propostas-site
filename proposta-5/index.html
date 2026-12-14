@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nômina · Proposta 5 · Minimalista com agenda</title>
+  <meta name="claude:search" content="Proposta de site para a Nômina, escola de avaliação psicológica, minimalista e focada em inscrições: aviso de turma aberta, abertura dividida com a próxima turma em destaque, agenda com filtro por público, passos da inscrição, escola, supervisão, equipe, perguntas e contato com WhatsApp.">
+  <meta name="description" content="Nômina, Escola de Avaliação Psicológica: cursos, supervisões e programas de aprofundamento para profissionais e estudantes de Psicologia.">
+  <link rel="icon" href="assets/img/simbolo-nomina.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/estilo.css">
+</head>
+<body>
+<div class="aviso-topo"><a href="index.html#agenda">Inscrições abertas · [Nome do curso 1] · início [dd/mm/aaaa] →</a></div>
+<header class="topo">
+  <div class="container topo__barra">
+    <a href="index.html" class="topo__logo"><img src="assets/img/logo-nomina-sem-assinatura.png" alt="Nômina" width="591" height="137"></a>
+    <input type="checkbox" id="menu" class="menu-check" aria-label="Abrir menu">
+    <label for="menu" class="menu-botao" aria-hidden="true"><span></span></label>
+    <nav class="nav"><a href="index.html#agenda">Agenda</a><a href="index.html#como-funciona">Como funciona</a><a href="index.html#escola">A Escola</a><a href="index.html#supervisao">Supervisão</a><a href="index.html#contato">Contato</a><a class="botao" href="#">Falar no WhatsApp</a></nav>
+  </div>
+</header>
+<main>
+
+<!-- 1. HERO DIVIDIDO -->
+<section class="hero">
+  <div class="hero__texto">
+    <span class="rotulo">Escola de Avaliação Psicológica</span>
+    <h1>Cursos e supervisão em avaliação psicológica.</h1>
+    <p class="lead">Para profissionais e estudantes de Psicologia que querem aprender com profundidade, ética e autonomia. Sem atalhos.</p>
+    <div class="botoes"><a class="botao" href="#agenda">Ver agenda</a><a class="botao botao--linha" href="#como-funciona">Como funciona</a></div>
+  </div>
+  <div class="hero__painel">
+    <div class="destaque">
+      <span class="rotulo rotulo--claro">Próxima turma</span>
+      <h2>[Nome do curso 1]</h2>
+      <p>Para psicólogas(os) com CRP ativo · [Online / Presencial]</p>
+      <div class="destaque__data"><small>Início</small><strong>[dd/mm/aaaa]</strong></div>
+      <a class="botao botao--claro" href="#">Garantir minha vaga</a>
+    </div>
+  </div>
+</section>
+
+<!-- 2. AGENDA COM FILTRO (CSS puro) -->
+<section class="secao" id="agenda">
+  <div class="container">
+    <div class="cab"><div><span class="rotulo">Agenda</span><h2>Turmas abertas</h2></div>
+    <p>Cursos exclusivos para psicólogas(os): após a inscrição, pedimos o número do CRP para liberar o acesso. Inscrições sem registro ativo são canceladas e reembolsadas.</p></div>
+    <div class="filtro">
+      <input type="radio" name="f" id="f-todos" checked><label for="f-todos">Todas</label>
+      <input type="radio" name="f" id="f-crp"><label for="f-crp">Para psicólogas(os)</label>
+      <input type="radio" name="f" id="f-est"><label for="f-est">Abertas a estudantes</label>
+      <div class="cursos"><article class="curso crp"><div class="curso__topo"><span class="curso__data">[dd/mm/aaaa]</span><span class="pill pill--crp">CRP ativo</span></div>
+<h3>[Nome do curso 1]</h3><p>[Resumo do curso em duas ou três linhas: para quem é, o que se aprende e como funciona.]</p><dl><dt>Formato</dt><dd>[Online / Presencial]</dd><dt>Carga horária</dt><dd>[carga horária]</dd><dt>Público</dt><dd>Para psicólogas(os) com CRP ativo</dd></dl>
+<a class="botao botao--bloco" href="#">Inscrever-se</a></article><article class="curso est"><div class="curso__topo"><span class="curso__data">[dd/mm/aaaa]</span><span class="pill">Estudantes</span></div>
+<h3>[Nome do curso 2]</h3><p>[Resumo do curso em duas ou três linhas: para quem é, o que se aprende e como funciona.]</p><dl><dt>Formato</dt><dd>[Online / Presencial]</dd><dt>Carga horária</dt><dd>[carga horária]</dd><dt>Público</dt><dd>Aberto a estudantes de Psicologia</dd></dl>
+<a class="botao botao--bloco" href="#">Inscrever-se</a></article><article class="curso crp"><div class="curso__topo"><span class="curso__data">[dd/mm/aaaa]</span><span class="pill pill--crp">CRP ativo</span></div>
+<h3>[Nome do curso 3]</h3><p>[Resumo do curso em duas ou três linhas: para quem é, o que se aprende e como funciona.]</p><dl><dt>Formato</dt><dd>[Online / Presencial]</dd><dt>Carga horária</dt><dd>[carga horária]</dd><dt>Público</dt><dd>Para psicólogas(os) com CRP ativo</dd></dl>
+<a class="botao botao--bloco" href="#">Inscrever-se</a></article></div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. COMO FUNCIONA -->
+<section class="secao secao--cinza" id="como-funciona">
+  <div class="container"><span class="rotulo">Como funciona</span><h2>Da escolha ao acesso, em quatro passos</h2><ol class="passos"><li><span>1</span><h3>Escolha a turma</h3><p>Veja público, formato e datas na agenda.</p></li><li><span>2</span><h3>Faça a inscrição</h3><p>O pagamento é feito na plataforma [Hotmart].</p></li><li><span>3</span><h3>Confirme o CRP</h3><p>Só para cursos exclusivos a psicólogas(os).</p></li><li><span>4</span><h3>Acesse o conteúdo</h3><p>O acesso é liberado após a confirmação.</p></li></ol></div>
+</section>
+
+<!-- 4. A ESCOLA -->
+<section class="secao" id="escola">
+  <div class="container">
+    <span class="rotulo">A Escola</span><h2>O que é a Nômina</h2>
+    <div class="ess"><div><h3>Por que</h3><p>Acreditamos que uma avaliação psicológica de qualidade começa muito antes da aplicação de um instrumento. A Nômina nasce para ampliar conhecimento, fortalecer a prática profissional e contribuir para avaliações mais éticas, conscientes e tecnicamente fundamentadas.</p></div><div><h3>Como</h3><p>Criamos experiências de aprendizagem que unem profundidade teórica, prática clínica e desenvolvimento de autonomia, por meio de cursos, supervisões e formações conduzidas por profissionais de referência.</p></div><div><h3>O quê</h3><p>Somos uma Escola de Avaliação Psicológica especializada na formação de profissionais e estudantes de Psicologia, com cursos, supervisões e programas de aprofundamento.</p></div></div>
+    <table class="comp"><thead><tr><th>Outros caminhos prometem</th><th>A Nômina propõe</th></tr></thead><tbody><tr><td>Promessas de diagnósticos rápidos e prontos.</td><td>Avaliações aprofundadas e direcionadas às necessidades de cada paciente.</td></tr><tr><td>A ideia de que um curso é a solução mágica para todas as dúvidas.</td><td>Construção de conhecimento, passo a passo, com fundamentação técnica.</td></tr><tr><td>“Tudo sobre o assunto” em poucas horas.</td><td>Autonomia para buscar os recursos que a sua prática pede.</td></tr><tr><td>Respostas prontas no lugar do raciocínio clínico.</td><td>Ética e cuidado em cada etapa do processo.</td></tr></tbody></table>
+    <h3 class="sub">A jornada</h3>
+    <ol class="trilha"><li><strong>Fundamentos</strong><span>Base teórica sólida para compreender o que está por trás de cada instrumento.</span></li><li><strong>Prática orientada</strong><span>Raciocínio clínico aplicado a situações reais, com análise e discussão.</span></li><li><strong>Supervisão</strong><span>Acompanhamento próximo para revisar decisões e ganhar segurança.</span></li><li><strong>Autonomia</strong><span>Escolhas conscientes, éticas e tecnicamente fundamentadas, por conta própria.</span></li></ol>
+  </div>
+</section>
+
+<!-- 5. SUPERVISÃO -->
+<section class="secao secao--verde" id="supervisao">
+  <div class="container duas">
+    <div><span class="rotulo rotulo--claro">Supervisão</span><h2>Supervisionar é diferente de atender.</h2><a class="botao botao--claro" href="#contato">Quero supervisão</a></div>
+    <div><p>Supervisionar é diferente de atender. Não basta saber fazer avaliação: a supervisão é uma área que pede um olhar próprio e que também precisa ser desenvolvida. Na Nômina, ela é um espaço para pensar casos com tempo, ética e fundamentação técnica.</p><h3 class="sub sub--claro">Em breve</h3><ul class="breve"><li><strong>Formação de supervisoras(es)</strong> Um programa para quem quer supervisionar em avaliação psicológica, com foco no papel psicoeducativo.</li><li><strong>Trilhas de aprendizagem</strong> Percursos de longo prazo para desenvolver competências com acompanhamento.</li><li><strong>Encontros presenciais</strong> Eventos para aprofundar temas e aproximar quem estuda e quem ensina.</li></ul></div>
+  </div>
+</section>
+
+<!-- 6. EQUIPE -->
+<section class="secao" id="equipe">
+  <div class="container"><span class="rotulo">Equipe</span><h2>Quem conduz</h2><div class="equipe"><div class="pessoa"><div class="pessoa__foto">Foto</div><div><h3>[Nome]</h3><small>CRP [00/00000]</small><p>[Mini currículo: formação, área de atuação e experiência em avaliação psicológica.]</p></div></div><div class="pessoa"><div class="pessoa__foto">Foto</div><div><h3>[Nome]</h3><small>CRP [00/00000]</small><p>[Mini currículo: formação, área de atuação e experiência em avaliação psicológica.]</p></div></div><div class="pessoa"><div class="pessoa__foto">Foto</div><div><h3>[Nome]</h3><small>CRP [00/00000]</small><p>[Mini currículo: formação, área de atuação e experiência em avaliação psicológica.]</p></div></div><div class="pessoa"><div class="pessoa__foto">Foto</div><div><h3>[Nome]</h3><small>CRP [00/00000]</small><p>[Mini currículo: formação, área de atuação e experiência em avaliação psicológica.]</p></div></div></div></div>
+</section>
+
+<!-- 7. DEPOIMENTOS + FAQ -->
+<section class="secao secao--cinza">
+  <div class="container duas duas--topo">
+    <div><span class="rotulo">Depoimentos</span><div class="depos"><figure><blockquote>[Depoimento real de aluna(o), enviado pela Nômina com autorização.]</blockquote><figcaption>[Nome] · [Profissão / cidade]</figcaption></figure><figure><blockquote>[Depoimento real de aluna(o), enviado pela Nômina com autorização.]</blockquote><figcaption>[Nome] · [Profissão / cidade]</figcaption></figure></div></div>
+    <div><span class="rotulo">Perguntas frequentes</span><div class="faq"><details><summary>Para quem são os cursos?</summary><p>Para profissionais e estudantes de Psicologia. Alguns cursos são exclusivos para psicólogas(os) com CRP ativo; isso aparece indicado em cada turma.</p></details><details><summary>Como faço a inscrição?</summary><p>Pelo botão de inscrição de cada curso, que leva à plataforma de pagamento [Hotmart]. O acesso ao conteúdo é liberado por lá após a confirmação.</p></details><details><summary>Qual a diferença entre curso e supervisão?</summary><p>O curso organiza conhecimento sobre um tema. A supervisão acompanha a sua prática, caso a caso, para revisar decisões com mais segurança.</p></details><details><summary>Os cursos são online ou presenciais?</summary><p>[A definir pela equipe.] Também estamos preparando encontros presenciais.</p></details><details><summary>Como falo com a equipe?</summary><p>Pelo formulário de contato, por WhatsApp ou pelo Instagram. Respondemos com calma, em até [prazo].</p></details></div></div>
+  </div>
+</section>
+
+<!-- 8. CONTATO -->
+<section class="secao" id="contato">
+  <div class="container duas duas--topo">
+    <div><span class="rotulo">Contato</span><h2>Ficou com dúvida? Fale com a gente.</h2>
+    <a class="botao botao--whats" href="#">Conversar no WhatsApp</a>
+    <ul class="canais"><li><small>E-mail</small><strong>[contato@escolanomina.com.br]</strong></li><li><small>WhatsApp</small><strong>[(00) 00000-0000]</strong></li><li><small>Instagram</small><strong>[@escolanomina]</strong></li></ul></div>
+    <form class="form form--borda" action="#" onsubmit="event.preventDefault();this.querySelector('.form__nota').textContent='Formulário de demonstração: no site final, ele será ligado ao e-mail da Nômina.'">
+  <label>Nome<input type="text" name="nome" autocomplete="name" required></label>
+  <label>E-mail<input type="email" name="email" autocomplete="email" required></label>
+  <label>Você é<select name="perfil"><option>Psicóloga(o)</option><option>Estudante de Psicologia</option><option>Outro</option></select></label>
+  <label>Assunto<select name="assunto"><option>Cursos</option><option>Supervisão</option><option>Outro assunto</option></select></label>
+  <label>Mensagem<textarea name="mensagem" required></textarea></label>
+  <label class="ok"><input type="checkbox" required> Concordo com o uso dos meus dados para receber esta resposta, conforme a Política de Privacidade.</label>
+  <button class="botao" type="submit">Enviar mensagem</button>
+  <p class="form__nota" aria-live="polite"></p>
+</form>
+  </div>
+</section>
+
+</main>
+<footer class="rodape">
+  <div class="container rodape__in">
+    <img src="assets/img/logo-nomina.png" alt="Nômina · Escola de Avaliação Psicológica" width="900" height="246" class="rodape__logo">
+    <nav><a href="index.html#agenda">Agenda</a><a href="index.html#como-funciona">Como funciona</a><a href="index.html#escola">A Escola</a><a href="index.html#supervisao">Supervisão</a><a href="index.html#contato">Contato</a><a href="politica.html#privacidade">Política de Privacidade</a><a href="politica.html#termos">Termos de Uso</a></nav>
+  </div>
+  <div class="container rodape__base"><span>© 2026 Nômina · CNPJ [00.000.000/0000-00]</span><span>[contato@escolanomina.com.br] · [(00) 00000-0000] · [@escolanomina]</span></div>
+</footer>
+<a class="whats" href="#" aria-label="Falar no WhatsApp">WhatsApp</a>
+</body>
+</html>
