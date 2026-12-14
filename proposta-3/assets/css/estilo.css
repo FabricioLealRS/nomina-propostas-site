@@ -68,7 +68,7 @@ h1,h2,h3,h4{color:var(--verde-profundo)}
 .abertura{padding:clamp(56px,8vw,100px) 0;border-bottom:1px solid var(--linha)}
 .abertura__grade{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(40px,6vw,96px);align-items:start}
 .sobre{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--verde-salvia);font-weight:600}
-.abertura h1{font-size:clamp(42px,5.8vw,76px);font-weight:400;line-height:1.02}
+.abertura h1{font-size:clamp(34px,4.2vw,54px);font-weight:400;line-height:1.08}
 .lead{font-size:clamp(17px,1.5vw,19px);color:var(--texto-suave);max-width:620px;margin-bottom:32px}
 .lead--larga{max-width:820px}
 .sumario{border-top:2px solid var(--verde-profundo);padding-top:20px}

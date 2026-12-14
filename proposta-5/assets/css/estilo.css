@@ -121,7 +121,7 @@ h2{font-size:clamp(32px,4vw,48px)}
 .comp th{text-align:left;padding:14px 18px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;background:var(--areia);color:var(--texto-suave)}
 .comp th+th{background:var(--verde-profundo);color:var(--areia)}
 .comp td{padding:14px 18px;border-bottom:1px solid var(--linha);vertical-align:top}
-.comp td:first-child{color:var(--texto-suave);text-decoration:line-through;text-decoration-color:var(--pedra)}
+.comp td:first-child{color:var(--texto)}
 .comp td+td{font-weight:500;color:var(--verde-profundo)}
 .sub{font-size:28px;margin:56px 0 20px}
 .sub--claro{color:var(--areia);margin-top:32px}
