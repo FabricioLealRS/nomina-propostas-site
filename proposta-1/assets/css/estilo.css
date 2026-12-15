@@ -163,8 +163,7 @@ h4 { font-size: 22px; }
 .estampa::before {
   content: "";
   position: absolute; inset: 0;
-  background: url("../img/simbolo-nomina-negativo.svg") 0 0 / 64px auto repeat;
-  opacity: .045;
+  background:url("../img/estampa-3.svg") center/cover no-repeat;opacity:.5;
   z-index: -1;
 }
 

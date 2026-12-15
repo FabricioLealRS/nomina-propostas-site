@@ -75,7 +75,7 @@ h1,h2,h3{color:var(--areia)}
 /* hero */
 .hero{min-height:100vh;min-height:100svh;display:grid;place-items:center;text-align:center;position:relative;isolation:isolate;
   background:radial-gradient(70% 60% at 50% 40%,#2f655b 0%,var(--verde-noite) 70%);padding:120px 0 90px}
-.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:url("../img/simbolo-nomina-negativo.svg") 0 0/72px auto repeat;opacity:.05}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:url("../img/estampa-3.svg") center/cover no-repeat;opacity:.9}
 .hero__logo{width:min(82%,620px);margin:0 auto 56px}
 .hero__frase{font:300 clamp(30px,4.4vw,54px)/1.15 var(--fonte-titulo);color:var(--areia);margin-bottom:22px}
 .hero__frase em{color:var(--pedra)}
