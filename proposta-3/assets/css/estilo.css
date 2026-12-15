@@ -1,3 +1,10 @@
+/* Fontes oficiais da marca (Projeto de Marca Nômina) */
+@font-face{font-family:"Glossy";src:url("../fonts/glossy.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"JUST Sans";src:url("../fonts/justsans-300.woff2") format("woff2");font-weight:300;font-style:normal;font-display:swap}
+@font-face{font-family:"JUST Sans";src:url("../fonts/justsans-400.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"JUST Sans";src:url("../fonts/justsans-500.woff2") format("woff2");font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:"JUST Sans";src:url("../fonts/justsans-600.woff2") format("woff2");font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:"JUST Sans";src:url("../fonts/justsans-700.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap}
 /* =========================================================
    Nômina · base comum a todas as propostas (Manual de Marca)
    Paleta: Verde Profundo #295951 · Verde Oliva #3A7066 ·
@@ -174,3 +181,9 @@ h1,h2,h3,h4{color:var(--verde-profundo)}
   .qualidades>div,.percurso li,.percurso li+li{padding-left:0;border-left:0}
   .docentes li{grid-template-columns:84px minmax(0,1fr);gap:16px}
 }
+
+/* A Glossy é fina: nos títulos pequenos ganha um traço leve para manter a leitura */
+h3,h4,summary,.sumario strong,.breve strong,.contato-lista strong,.canais strong,.canais dd,.tabela strong,.painel h3,.linha-curso__data,.perfil strong,.cartao__num,.lista-num span,.jornada__marco,.mini h4,.pessoa h3,.docentes h3,.contato-lista a{-webkit-text-stroke:.45px currentColor}
+.manifesto,.destaque,.hero__frase,.depo blockquote,.depos p,.depo-grade blockquote,.depos blockquote,.destaque__data strong,.qualidades h3{-webkit-text-stroke:.3px currentColor}
+/* A Glossy não tem itálico: mantém o destaque só pela cor */
+em,i,blockquote,cite,.destaque,.depos p,.hero h1 em{font-style:normal}

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Camada_1" data-name="Camada 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1920 1080">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+      }
+
+      .cls-2 {
+        fill: url(#Gradiente_sem_nome_22);
+      }
+
+      .cls-3 {
+        fill: url(#Gradiente_sem_nome_16);
+      }
+
+      .cls-4 {
+        fill: url(#Gradiente_sem_nome_28);
+      }
+
+      .cls-5 {
+        fill: #bcb4ac;
+      }
+
+      .cls-6 {
+        fill: url(#Novo_padrão);
+      }
+
+      .cls-7 {
+        fill: url(#Gradiente_sem_nome_16-2);
+      }
+    </style>
+    <linearGradient id="Gradiente_sem_nome_28" data-name="Gradiente sem nome 28" x1="310.68" y1="-7928.51" x2="327.11" y2="-7908.93" gradientTransform="translate(589.67 -7803.68) rotate(5.79) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#efede8"/>
+      <stop offset="1" stop-color="#c9c0b6"/>
+    </linearGradient>
+    <linearGradient id="Gradiente_sem_nome_22" data-name="Gradiente sem nome 22" x1="298.02" y1="-7947.21" x2="308.07" y2="-7935.23" gradientTransform="translate(589.67 -7803.68) rotate(5.79) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#c9c0b6"/>
+      <stop offset="1" stop-color="#efede8"/>
+    </linearGradient>
+    <linearGradient id="Gradiente_sem_nome_16" data-name="Gradiente sem nome 16" x1="80.08" y1="-7486.16" x2="756.28" y2="-7095.76" gradientTransform="translate(-172.91 -7259.23) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#295951"/>
+      <stop offset=".31" stop-color="#2d5f56"/>
+      <stop offset=".73" stop-color="#3a7066"/>
+      <stop offset="1" stop-color="#467f74"/>
+    </linearGradient>
+    <linearGradient id="Gradiente_sem_nome_16-2" data-name="Gradiente sem nome 16" x1="143.06" y1="-7397.31" x2="660.93" y2="-7098.32" xlink:href="#Gradiente_sem_nome_16"/>
+    <pattern id="Novo_padrão" data-name="Novo padrão" x="0" y="0" width="200" height="220" patternTransform="translate(-1623.74 -9748.68)" patternUnits="userSpaceOnUse" viewBox="0 0 200 220">
+      <g>
+        <rect class="cls-1" width="200" height="220"/>
+        <polygon class="cls-4" points="114.22 94.39 96.28 112.59 104.2 117.9 114.22 94.39"/>
+        <circle class="cls-5" cx="100.24" cy="115.25" r="4.77"/>
+        <path class="cls-2" d="M94.29,124.12c-1.14-.76-2.07-1.71-2.81-2.77l-5.7,15.47,12.15-11.15c-1.26-.28-2.5-.78-3.63-1.55Z"/>
+        <path class="cls-3" d="M177.1,115.6c0,45.48-34.59,82.48-77.1,82.48S22.9,161.08,22.9,115.6,57.49,33.12,100,33.12s77.1,37,77.1,82.48ZM137.88,50.09c-30.14-17.49-71.65-2.43-92.54,33.57-20.89,36-13.36,79.51,16.78,97,30.14,17.49,71.65,2.43,92.54-33.57,20.89-36,13.36-79.51-16.78-97Z"/>
+        <path class="cls-7" d="M134.97,28.76l.14.09c.25.15.53.22.82.22l16.39-.33,7.33,14.67c.13.26.33.47.57.62l.14.09c.54.32,1.22.29,1.71-.1.5-.38.71-1.03.53-1.63l-5.63-19.37c-.22-.76-.99-1.22-1.76-1.07l-19.77,4.01c-.61.12-1.09.61-1.2,1.23-.11.62.18,1.24.71,1.56Z"/>
+      </g>
+    </pattern>
+  </defs>
+  <rect class="cls-6" x="-31.36" y="-24.34" width="1982.73" height="1128.68"/>
+</svg>
