@@ -104,6 +104,16 @@ h2{font-size:clamp(34px,4.4vw,54px)}
 .estacao__caixa{background:#fff;border-radius:24px;padding:clamp(26px,3vw,40px);box-shadow:0 24px 50px -36px rgba(30,70,64,.45)}
 .estacao--esq .estacao__caixa{grid-column:1}
 .estacao--dir .estacao__caixa{grid-column:2}
+.estacao__foto{width:100%;border-radius:24px;align-self:center}
+@media (min-width:981px){
+  .estacao__foto{grid-row:1}
+  .estacao--esq .estacao__foto{grid-column:2}
+  .estacao--dir .estacao__foto{grid-column:1}
+}
+@media (max-width:980px){
+  .estacao__foto{margin-top:16px}
+}
+
 .estacao h3{font-size:clamp(28px,2.8vw,36px)}
 .cursos{display:grid;gap:14px;margin:18px 0}
 .curso{border:1px solid var(--linha);border-radius:18px;padding:22px}
@@ -126,7 +136,7 @@ h2{font-size:clamp(34px,4.4vw,54px)}
 .secao--salvia{background:var(--verde-salvia)}
 .secao--salvia h2{color:var(--areia)}.secao--salvia .rotulo{color:var(--areia);opacity:.8}
 .equipe{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;text-align:center}
-.pessoa__foto{aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff,#d9d3cb);display:grid;place-items:center;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--texto-suave);width:min(100%,210px);margin:0 auto 18px}
+.pessoa__foto{width:min(100%,210px);aspect-ratio:1;object-fit:cover;object-position:center 30%;border-radius:50%;margin:0 auto 18px}
 .pessoa h3{font-size:26px;margin-bottom:2px}
 .pessoa small{color:var(--verde-salvia);font-weight:600;letter-spacing:.08em}
 .pessoa p{font-size:14.5px;color:var(--texto-suave);margin-top:10px}
