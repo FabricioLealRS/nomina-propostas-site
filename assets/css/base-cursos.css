@@ -1,0 +1,215 @@
+/* Fontes oficiais da marca (Projeto de Marca Nômina) */
+@font-face{font-family:"Glossy";src:url("../fonts/glossy.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"JUST Sans";src:url("../fonts/justsans-300.woff2") format("woff2");font-weight:300;font-style:normal;font-display:swap}
+@font-face{font-family:"JUST Sans";src:url("../fonts/justsans-400.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"JUST Sans";src:url("../fonts/justsans-500.woff2") format("woff2");font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:"JUST Sans";src:url("../fonts/justsans-600.woff2") format("woff2");font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:"JUST Sans";src:url("../fonts/justsans-700.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap}
+/* =========================================================
+   Nômina · base comum a todas as propostas (Manual de Marca)
+   Paleta: Verde Profundo #295951 · Verde Oliva #3A7066 ·
+   Verde Sálvia #467F74 · Pedra #A89F98 · Areia #EFEDE8
+   Fontes da marca: Glossy (títulos) e JUST Sans (textos).
+   Substitutas usadas até recebermos os arquivos das fontes:
+   Cormorant Garamond (Glossy) e Montserrat (JUST Sans),
+   as mesmas que o PDF do manual usou.
+   ========================================================= */
+:root{
+  --verde-profundo:#295951; --verde-oliva:#3A7066; --verde-salvia:#467F74;
+  --pedra:#A89F98; --areia:#EFEDE8;
+  --verde-noite:#1E4640; --off-white:#F7F5F1; --texto:#22302D; --texto-suave:#5B6663;
+  --linha:rgba(41,89,81,.18); --linha-clara:rgba(239,237,232,.22);
+  --fonte-titulo:"Glossy","Cormorant Garamond",Georgia,serif;
+  --fonte-texto:"JUST Sans","Montserrat","Helvetica Neue",Arial,sans-serif;
+  --largura:1180px; color-scheme:light;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{margin:0;font:400 16.5px/1.7 var(--fonte-texto);color:var(--texto);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+p{margin:0 0 1.1em}
+h1,h2,h3,h4{font-family:var(--fonte-titulo);font-weight:400;line-height:1.08;margin:0 0 .5em}
+.container{width:min(100% - 40px,var(--largura));margin-inline:auto}
+.campo{background:rgba(168,159,152,.25);padding:1px 6px;border-radius:2px}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,label:focus-visible{outline:2px solid var(--verde-salvia);outline-offset:3px}
+.menu-check,.menu-botao{display:none}
+.form{display:grid;gap:18px}
+.form label{display:grid;gap:8px;font-size:13px;font-weight:600;letter-spacing:.05em}
+.form input,.form select,.form textarea{font:400 16px/1.5 var(--fonte-texto);color:var(--texto);background:#fff;border:1px solid var(--linha);border-radius:2px;padding:13px 14px;width:100%}
+.form textarea{min-height:130px;resize:vertical}
+.form .ok{display:flex;gap:12px;align-items:flex-start;font-weight:400;letter-spacing:0;font-size:13.5px}
+.form .ok input{width:18px;height:18px;flex:none;margin-top:3px;accent-color:var(--verde-profundo)}
+.form__nota{font-size:13.5px;min-height:1.4em;margin:0}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+/* Página de Política de Privacidade e Termos de Uso (todas as propostas) */
+.legal{max-width:760px;margin:0 auto;padding:72px 0 96px}
+.legal h1{font-size:clamp(36px,5vw,52px);color:var(--verde-profundo)}
+.legal h2{font-size:26px;color:var(--verde-profundo);margin-top:36px}
+.legal section+section{margin-top:72px;padding-top:56px;border-top:1px solid var(--linha)}
+.legal__aviso{font-size:13.5px;border-left:2px solid var(--pedra);padding:4px 0 4px 14px;color:var(--texto-suave)}
+.legal__indice{display:flex;flex-wrap:wrap;gap:12px 28px;padding:16px 0;margin:24px 0 48px;border-block:1px solid var(--linha)}
+.legal__indice a{font-size:13px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:var(--verde-profundo);text-decoration:none}
+.legal li{margin-bottom:8px}
+
+/* ===== Página de cursos ===== */
+
+body{background:#fff}
+h1,h2,h3{color:var(--verde-profundo)}
+h2{font-size:clamp(32px,4vw,48px)}
+.rotulo{display:block;font:600 12px/1.4 var(--fonte-texto);letter-spacing:.14em;text-transform:uppercase;color:var(--verde-salvia);margin-bottom:12px}
+.rotulo--claro{color:var(--pedra)}
+.lead{font-size:clamp(17px,1.6vw,19px);color:var(--texto-suave);max-width:540px}
+.botao{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:8px;background:var(--verde-profundo);color:#fff;text-decoration:none;font:600 14.5px/1 var(--fonte-texto);border:1.5px solid var(--verde-profundo);cursor:pointer;transition:.2s}
+.botao:hover{background:var(--verde-noite)}
+.botao--linha{background:#fff;color:var(--verde-profundo)}
+.botao--linha:hover{background:var(--areia)}
+.botao--claro{background:var(--areia);color:var(--verde-profundo);border-color:var(--areia)}
+.botao--claro:hover{background:#fff}
+.botao--bloco{width:100%}
+.botao--whats{margin:12px 0 28px}
+.botoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+
+.aviso-topo{background:var(--verde-profundo);text-align:center;font-size:13.5px;padding:9px 16px}
+.aviso-topo a{color:var(--areia);text-decoration:none;font-weight:500}
+.topo{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--linha)}
+.topo__barra{display:flex;align-items:center;justify-content:space-between;min-height:74px}
+.topo__logo img{width:140px}
+.nav{display:flex;align-items:center;gap:28px}
+.nav a:not(.botao){color:var(--texto);text-decoration:none;font-size:14.5px;font-weight:500}
+.nav a:not(.botao):hover{color:var(--verde-salvia)}
+.nav .botao{min-height:42px}
+
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:72vh}
+.hero__texto{padding:clamp(48px,7vw,96px) clamp(20px,5vw,72px) clamp(48px,7vw,96px) max(20px,calc((100vw - var(--largura))/2));display:flex;flex-direction:column;justify-content:center}
+.hero h1{font-size:clamp(42px,5.6vw,72px);line-height:1.02}
+.hero__painel{background:var(--verde-profundo);display:grid;place-items:center;padding:48px 24px;position:relative;isolation:isolate;overflow:hidden}
+.hero__painel::before{content:"";position:absolute;inset:0;z-index:-1;background:url("../img/simbolo-nomina-negativo.svg") center/min(80%,460px) auto no-repeat;opacity:.12}
+.destaque{background:rgba(30,70,64,.75);backdrop-filter:blur(6px);border:1px solid var(--linha-clara);border-radius:16px;padding:36px;width:min(100%,420px);color:rgba(239,237,232,.85)}
+.destaque h2{color:var(--areia);font-size:clamp(30px,3vw,38px)}
+.destaque__data{display:flex;justify-content:space-between;align-items:baseline;border-block:1px solid var(--linha-clara);padding:14px 0;margin:20px 0 24px}
+.destaque__data small{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--pedra)}
+.destaque__data strong{font:400 26px/1 var(--fonte-titulo);color:var(--areia)}
+.destaque .botao{width:100%}
+
+.secao{padding:clamp(64px,8vw,104px) 0}
+.secao--cinza{background:var(--areia)}
+.secao--verde{background:var(--verde-profundo);color:rgba(239,237,232,.85)}
+.secao--verde h2{color:var(--areia)}
+.cab{display:flex;justify-content:space-between;align-items:end;gap:32px;flex-wrap:wrap;margin-bottom:28px}
+.cab p{max-width:440px;font-size:14px;color:var(--texto-suave);margin:0}
+
+.filtro>input{position:absolute;opacity:0;pointer-events:none}
+.filtro>label{display:inline-flex;align-items:center;min-height:42px;padding:0 18px;border-radius:999px;border:1px solid var(--linha);font-size:14px;font-weight:500;cursor:pointer;margin:0 8px 28px 0;color:var(--texto)}
+.filtro>input:checked+label{background:var(--verde-profundo);color:#fff;border-color:var(--verde-profundo)}
+.filtro>input:focus-visible+label{outline:2px solid var(--verde-salvia);outline-offset:2px}
+#f-crp:checked~.cursos .est,#f-est:checked~.cursos .crp{display:none}
+.cursos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.curso{border:1px solid var(--linha);border-radius:14px;padding:26px;display:flex;flex-direction:column;transition:.2s}
+.curso:hover{border-color:var(--verde-salvia);box-shadow:0 14px 30px -20px rgba(41,89,81,.45)}
+.curso__topo{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}
+.curso__data{font-weight:600;color:var(--verde-profundo)}
+.pill{font-size:12px;font-weight:600;padding:5px 10px;border-radius:999px;background:var(--areia);color:var(--verde-profundo)}
+.pill--crp{background:var(--verde-profundo);color:#fff}
+.curso h3{font-size:27px}
+.curso p{font-size:14.5px;color:var(--texto-suave)}
+.curso dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 14px;font-size:14px;margin:4px 0 22px}
+.curso dt{color:var(--texto-suave)}.curso dd{margin:0;text-align:right;font-weight:500}
+.curso .botao{margin-top:auto}
+
+.passos{list-style:none;padding:0;margin:36px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;counter-reset:p}
+.passos li{background:#fff;border-radius:14px;padding:26px}
+.passos span{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--verde-profundo);color:#fff;font-weight:600;margin-bottom:18px}
+.passos h3{font-size:24px}.passos p{font-size:14.5px;color:var(--texto-suave);margin:0}
+
+.escola__abertura{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:32px;align-items:center}
+.escola__foto,.supervisao__foto{width:100%;border-radius:14px}
+.escola__foto{aspect-ratio:2;object-fit:cover;object-position:center 32%}
+.supervisao__foto{margin-bottom:20px}
+@media (max-width:760px){
+  .escola__abertura{grid-template-columns:minmax(0,1fr);gap:12px}
+}
+
+.ess{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin:28px 0 48px}
+.ess h3{font-size:26px;padding-bottom:10px;border-bottom:2px solid var(--verde-profundo)}
+.ess p{font-size:15px;color:var(--texto-suave)}
+.comp{width:100%;border-collapse:collapse;font-size:15px}
+.comp th{text-align:left;padding:14px 18px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;background:var(--areia);color:var(--texto-suave)}
+.comp th+th{background:var(--verde-profundo);color:var(--areia)}
+.comp td{padding:14px 18px;border-bottom:1px solid var(--linha);vertical-align:top}
+.comp td:first-child{color:var(--texto)}
+.comp td+td{font-weight:500;color:var(--verde-profundo)}
+.sub{font-size:28px;margin:56px 0 20px}
+.sub--claro{color:var(--areia);margin-top:32px}
+.trilha{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));counter-reset:t}
+.trilha li{padding:20px 20px 0 0;border-top:4px solid var(--pedra);display:grid;gap:6px;font-size:14.5px;color:var(--texto-suave)}
+.trilha li:nth-child(2){border-color:var(--verde-salvia)}.trilha li:nth-child(3){border-color:var(--verde-oliva)}.trilha li:nth-child(4){border-color:var(--verde-profundo)}
+.trilha strong{font:400 24px/1.2 var(--fonte-titulo);color:var(--verde-profundo)}
+
+.duas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(36px,6vw,80px);align-items:center}
+.duas--topo{align-items:start}
+.breve{list-style:none;padding:0;margin:0}
+.breve li{padding:12px 0;border-top:1px solid var(--linha-clara);font-size:15px}
+.breve strong{color:var(--areia)}
+
+.equipe{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:28px}
+.pessoa{display:grid;grid-template-columns:96px minmax(0,1fr);gap:20px;align-items:start;border:1px solid var(--linha);border-radius:14px;padding:20px}
+.pessoa__foto{width:100%;aspect-ratio:1;object-fit:cover;object-position:center 30%;border-radius:10px}
+.pessoa h3{font-size:24px;margin-bottom:0}
+.pessoa small{font-weight:600;color:var(--verde-salvia)}
+.pessoa p{font-size:14px;color:var(--texto-suave);margin:6px 0 0}
+
+.depos figure{margin:0 0 16px;background:#fff;border-radius:14px;padding:24px}
+.depos blockquote{margin:0 0 12px;font:400 22px/1.4 var(--fonte-titulo);color:var(--verde-profundo)}
+.depos figcaption{font-size:13px;color:var(--texto-suave)}
+.faq details{border-bottom:1px solid var(--linha)}
+.faq summary{cursor:pointer;list-style:none;padding:18px 30px 18px 0;position:relative;font-weight:600;color:var(--verde-profundo)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:4px;top:14px;font-size:22px;font-weight:400}
+.faq details[open] summary::after{content:"–"}
+.faq p{font-size:15px;color:var(--texto-suave)}
+
+.canais{list-style:none;padding:0;margin:0}
+.canais li{padding:14px 0;border-top:1px solid var(--linha)}
+.canais small{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--verde-salvia);font-weight:600}
+.canais strong{font-weight:500;font-size:17px}
+.form--borda{border:1px solid var(--linha);border-radius:14px;padding:clamp(22px,3vw,36px)}
+.form input,.form select,.form textarea{border-radius:8px}
+.form .botao{justify-self:start}
+
+
+.rodape{border-top:1px solid var(--linha);padding:48px 0 24px;font-size:14px}
+.rodape__in{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:28px}
+.rodape__logo{width:220px}
+.rodape nav{display:flex;flex-wrap:wrap;gap:10px 22px}
+.rodape a{color:var(--texto);text-decoration:none}
+.rodape a:hover{color:var(--verde-salvia)}
+.rodape__base{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;margin-top:32px;padding-top:18px;border-top:1px solid var(--linha);font-size:12.5px;color:var(--texto-suave)}
+
+@media (max-width:980px){
+  .menu-botao{display:grid;place-items:center;width:46px;height:46px;border:1px solid var(--linha);border-radius:8px;cursor:pointer}
+  .menu-botao span,.menu-botao span::before,.menu-botao span::after{display:block;width:18px;height:1.5px;background:var(--verde-profundo);position:relative;content:""}
+  .menu-botao span::before{position:absolute;top:-6px}.menu-botao span::after{position:absolute;top:6px}
+  .nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:#fff;padding:8px 20px 20px;border-bottom:1px solid var(--linha)}
+  .nav a:not(.botao){padding:14px 0;border-bottom:1px solid var(--linha)}
+  .nav .botao{margin-top:14px}
+  .menu-check:checked~.nav{display:flex}
+  .cursos{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .passos,.trilha{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:24px}
+}
+@media (max-width:760px){
+  .hero,.duas,.ess,.equipe,.cursos{grid-template-columns:minmax(0,1fr)}
+  .hero__texto{padding-inline:20px}
+  .comp thead{display:none}.comp tr{display:grid;border-bottom:1px solid var(--linha);padding:8px 0}.comp td{border:0;padding:4px 0}
+}
+@media (max-width:520px){.passos,.trilha{grid-template-columns:minmax(0,1fr)}.pessoa{grid-template-columns:72px minmax(0,1fr)}}
+
+/* A Glossy é fina: nos títulos pequenos ganha um traço leve para manter a leitura */
+h3,h4,summary,.sumario strong,.breve strong,.contato-lista strong,.canais strong,.canais dd,.tabela strong,.painel h3,.linha-curso__data,.perfil strong,.cartao__num,.lista-num span,.jornada__marco,.mini h4,.pessoa h3,.docentes h3,.contato-lista a{-webkit-text-stroke:.45px currentColor}
+.manifesto,.destaque,.hero__frase,.depo blockquote,.depos p,.depo-grade blockquote,.depos blockquote,.destaque__data strong,.qualidades h3{-webkit-text-stroke:.3px currentColor}
+/* A Glossy não tem itálico: mantém o destaque só pela cor */
+em,i,blockquote,cite,.destaque,.depos p,.hero h1 em{font-style:normal}
+
+/* WhatsApp fixo */
+.whats{position:fixed;right:18px;bottom:18px;z-index:60;min-height:48px;padding:0 20px 0 16px;border-radius:999px;display:flex;align-items:center;gap:9px;background:var(--verde-salvia);color:#fff;font-weight:600;font-size:14px;text-decoration:none;box-shadow:0 0 0 1px rgba(239,237,232,.35),0 12px 30px -10px rgba(20,48,43,.7)}
+.whats:hover{background:var(--verde-oliva)}
+@media (max-width:760px){.whats{width:52px;height:52px;padding:0;justify-content:center}.whats span{position:absolute;clip-path:inset(50%)}}

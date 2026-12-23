@@ -1,18 +1,18 @@
-# Nômina · 5 propostas de site (HTML + CSS puro)
+# Nômina · site (HTML + CSS puro)
 
-Abra `index.html` para comparar as cinco. Cada proposta está em `proposta-N/`:
-- `index.html`: página inicial completa (site de uma página, com âncoras no menu)
-- `cursos.html`: segunda página, com catálogo filtrável, trilha de Memória e registro de interesse (`assets/css/cursos.css` e `assets/js/cursos.js`)
+## Site atual
+- `index.html`: página inicial (base: proposta 2, com partes das propostas 1 e 3 escolhidas pelas clientes)
+- `cursos.html`: página de cursos (base: proposta 5, com o curso aberto em destaque verde como na proposta 4)
 - `politica.html`: Política de Privacidade e Termos de Uso (modelo para revisão jurídica)
-- `assets/css/estilo.css`: base comum da marca + estilo próprio da proposta
-- `assets/img/`: logotipos, símbolo e estampas oficiais em SVG (do Projeto de Marca)
-- `assets/fonts/`: Glossy (títulos) e JUST Sans (textos) em WOFF2
+- `assets/css/inicial.css`: página inicial e política. `assets/css/base-cursos.css` e `assets/css/cursos.css`: página de cursos
+- `assets/js/cursos.js`: filtros e janelas. `assets/js/agenda.js`: botão "Agendar supervisão individual"
 
-A JUST Sans tem EULA própria: confirmar com a agência a licença de uso web antes de publicar o site definitivo.
-Tudo entre colchetes é para a Nômina preencher.
+## Versão anterior
+`propostas-anteriores.html` abre a galeria com as cinco propostas, que seguem intactas em `proposta-1/` a `proposta-5/`.
 
-Para o Elementor grátis: cada <section> vira uma seção/container; o formulário precisa de um
-plugin (o widget de formulário é do Elementor Pro), e o filtro de cursos da proposta 5 é CSS puro.
+## Falta
+- Preencher tudo o que está entre colchetes
+- Ligar os botões de compra à Hotmart, o "Tenho interesse" à lista de e-mails, o WhatsApp ao número e a agenda da supervisão à ferramenta escolhida
+- Confirmar com a agência a licença de uso web da JUST Sans
 
-Na página de cursos, os filtros e as janelas usam um JavaScript pequeno, sem bibliotecas. Falta ligar os botões
-de compra à Hotmart e o registro de interesse à lista de e-mails.
+Para o Elementor grátis: cada `<section>` vira uma seção/container; o formulário precisa de um plugin (o widget é do Elementor Pro).
